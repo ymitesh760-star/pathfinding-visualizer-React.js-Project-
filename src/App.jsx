@@ -1,4 +1,5 @@
 import React, { useState, useCallback, useRef, useEffect } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import Grid from './components/Grid';
 import Navbar from './components/Navbar';
 import Dashboard from './components/Dashboard';
@@ -379,6 +380,7 @@ function App() {
           selectedAlgorithm={selectedAlgorithm}
         />
       </div>
+      <Analytics />
     </div>
   );
 }
